@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   <img src="assets/logo.svg" alt="Kip" width="160" /><br/>
   kip
@@ -40,6 +42,9 @@ and more coming soon!!! create an issue to request providers.
 ```bash
 # Install dependencies
 npm install
+
+# Install Playwright browser binaries
+npx playwright install
 
 # Set up your .env (you need these to start)
 AGENTMAIL_API_KEY=am_... # from https://console.agentmail.to
